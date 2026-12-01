@@ -14,7 +14,7 @@ awesome-github-wechat-weapp 是由[OpenDigg](http://www.opendigg.com/)整理并�
 
 ## UI组件
 
-* [weui-wxss](https://github.com/weui/weui-wxss) ⭐ 15,278 | 🐛 64 | 🌐 Less | 📅 2026-03-12 ★1873 - 同微信原生视觉体验一致的基础样式库
+* [weui-wxss](https://github.com/weui/weui-wxss) ⭐ 15,279 | 🐛 64 | 🌐 Less | 📅 2026-03-12 ★1873 - 同微信原生视觉体验一致的基础样式库
 * [wux](https://github.com/skyvow/wux) ⭐ 5,032 | 🐛 29 | 🌐 JavaScript | 📅 2024-04-25 ★163 - 微信小程序自定义组件
 * [wx-charts](https://github.com/xiaolin3303/wx-charts) ⭐ 4,980 | 🐛 286 | 🌐 JavaScript | 📅 2023-10-14 ★449 - 微信小程序图表工具
 * [wx\_calendar](https://github.com/treadpit/wx_calendar) ⭐ 2,447 | 🐛 50 | 🌐 JavaScript | 📅 2023-02-04 ★65 - 小程序日历
@@ -29,7 +29,7 @@ awesome-github-wechat-weapp 是由[OpenDigg](http://www.opendigg.com/)整理并�
 * [wetoast](https://github.com/kiinlam/wetoast) ⚠️ Archived ★77 - 仿照微信小程序提供的showToast功能
 * [chartjs-wechat-mini-app](https://github.com/xiabingwu/chartjs-wechat-mini-app) ⭐ 210 | 🐛 15 | 🌐 JavaScript | 📅 2017-01-11 ★42 - chartjs微信小程序适配
 * [wxapp-charts](https://github.com/hawx1993/wxapp-charts) ⭐ 205 | 🐛 5 | 🌐 JavaScript | 📅 2018-01-04 ★52 - 微信小程序图表charts组件
-* [wx-alphabetical-listview](https://github.com/zhongjie-chen/wx-alphabetical-listview) ⭐ 194 | 🐛 0 | 🌐 JavaScript | 📅 2017-03-11 ★71 - 带字母可滑动的列表小程序
+* [wx-alphabetical-listview](https://github.com/zhongjie-chen/wx-alphabetical-listview) ⭐ 193 | 🐛 0 | 🌐 JavaScript | 📅 2017-03-11 ★71 - 带字母可滑动的列表小程序
 * [citySelect](https://github.com/chenjinxinlove/citySelect) ⭐ 190 | 🐛 0 | 🌐 JavaScript | 📅 2018-11-29 ★42 - 微信小程序城市选择器
 * [WeiXinProject](https://github.com/lidong1665/WeiXinProject) ⭐ 166 | 🐛 3 | 🌐 JavaScript | 📅 2016-11-16 ★36 - 列表的上拉刷新和上拉加载
 * [wx-drawer](https://github.com/zhongjie-chen/wx-drawer) ⭐ 158 | 🐛 3 | 🌐 JavaScript | 📅 2017-01-12 ★70 - 小程序模仿QQ6侧滑菜单
@@ -46,7 +46,7 @@ awesome-github-wechat-weapp 是由[OpenDigg](http://www.opendigg.com/)整理并�
 
 ## 实用库
 
-* [wxParse](https://github.com/icindy/wxParse) ⭐ 7,701 | 🐛 217 | 🌐 JavaScript | 📅 2020-03-19 ★1107 - 微信小程序富文本解析自定义组件
+* [wxParse](https://github.com/icindy/wxParse) ⭐ 7,700 | 🐛 217 | 🌐 JavaScript | 📅 2020-03-19 ★1107 - 微信小程序富文本解析自定义组件
 * [wechat-weapp-redux](https://github.com/charleyw/wechat-weapp-redux) ⭐ 478 | 🐛 14 | 🌐 JavaScript | 📅 2018-07-10 ★189 - 微信小程序Redux绑定
 * [wxapp-jsapi](https://github.com/baidumapapi/wxapp-jsapi) ⭐ 470 | 🐛 12 | 🌐 JavaScript | 📅 2026-09-23 ★49 - 百度地图微信小程序
 * [WxNotificationCenter](https://github.com/icindy/WxNotificationCenter) ⭐ 420 | 🐛 4 | 🌐 JavaScript | 📅 2018-10-13 ★86 - 微信小程序通知广播模式类
@@ -166,4 +166,4 @@ awesome-github-wechat-weapp 是由[OpenDigg](http://www.opendigg.com/)整理并�
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
